@@ -83,7 +83,7 @@ The interim sending-limit setting as **ON** for senders from the countries liste
 
 ## 2.1 Sender countries
 
-The setting is shown as **ON** for senders from:
+The SFSA setting is shown as **ON** for senders from:
 
 | No. | Sender country |
 |---:|---|
