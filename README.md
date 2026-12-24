@@ -2,7 +2,7 @@
 ## Customer Service Agent Guide
 
 > **Internal knowledge-base document**  
-> **Audience:** Customer Service, Customer Support Team Leads and relevant escalation teams  
+> **Audience:** Customer Service Agents.  
 > **Purpose:** Help agents identify, calculate and explain interim sending limits accurately before advising customers or requesting documents.
 
 ---
@@ -13,7 +13,7 @@
 |---|---|
 | Document | SFSA Interim Sending Limits – Customer Service Agent Guide |
 | Reference | [PRE-936 – Interim Sending Limits](https://talkremit.atlassian.net/browse/PRE-936) |
-| Source material | Country-classification, limit and error-message screenshots supplied for this guide, plus the operational instructions provided by the requester |
+| Source material | Country-classification, limit and error-messages, plus the operational instructions provided by the requester i.e from Jira SFSA PSI |
 | Status | Internal working guide – confirm policy-dependent items marked **Verification required** before treating them as final policy |
 | Currency used in configuration table | Swedish Krona (SEK) |
 
@@ -42,7 +42,7 @@
 
 ### What are SFSA interim sending limits?
 
-SFSA interim sending limits are temporary or interim transaction and customer sending thresholds applied to certain sending corridors and destination-country classes. The configuration shown in the supplied screenshots groups destination countries into **Class A, Class B and Class C**. Each class has defined limits for different types of transfers and customer activity.
+SFSA interim sending limits are temporary or interim transaction and customer sending thresholds applied to certain sending corridors and destination-country classes.The destination countries is grouped into **Class A, Class B and Class C**. Each class has defined limits for different types of transfers and customer activity.
 
 For Customer Service Agents, this means that a customer may be unable to send a transaction even when:
 
@@ -55,7 +55,7 @@ The system may be enforcing a specific limit, such as a per-transaction, daily, 
 
 ### Why agents need to understand the limits
 
-The correct response depends on **which limit has been reached**. Not every limit issue requires Source of Funds (SOF) documents, and not every limit can be increased by the support team.
+The correct response depends on **which limit has been reached**. Not every limit issue requires Source of Funds (SOF) documents, and not every limit can be increased by the Transaction Monitoring team.
 
 An agent must first identify the exact error and the applicable limit. For example:
 
@@ -79,7 +79,7 @@ An agent must first identify the exact error and the applicable limit. For examp
 
 # 2. Where the rules apply
 
-The supplied configuration shows the interim sending-limit setting as **ON** for senders from the countries listed below. The destination country is then assigned to a class, and the applicable limit is determined by that destination class.
+The interim sending-limit setting as **ON** for senders from the countries listed below. The destination country is then assigned to a class, and the applicable limit is determined by that destination class.
 
 ## 2.1 Sender countries
 
@@ -105,7 +105,7 @@ The setting is shown as **ON** for senders from:
 | 16 | Portugal |
 | 17 | Sweden |
 
-**Agent guidance:** Confirm the customer's sending country before applying this guide. The list above identifies the sender countries shown as enabled in the supplied configuration; it is not a list of destination countries.
+**Agent guidance:** Confirm the customer's sending country before applying this guide. The list above identifies the sender countries shown as **ON** in the system; it is not a list of destination countries.
 
 ## 2.2 Destination country classes
 
@@ -173,7 +173,7 @@ Destination countries are grouped into three classes. The class determines which
 
 ### Class C
 
-The configuration states: **“Every country not listed here is Class C.”** The following Class C countries are visible in the supplied screenshot:
+The configuration (system settings) states: **“Every country not listed here is Class C.”** The following are the Class C countries:
 
 | No. | Destination country | No. | Destination country |
 |---:|---|---:|---|
@@ -228,7 +228,7 @@ The configuration states: **“Every country not listed here is Class C.”** Th
 |  |  | 77 | Iceland |
 |  |  | 78 | Italy |
 
-> **Important classification rule:** The screenshot explicitly says that any destination country not listed in Class A or Class B is Class C. If a country is not visible in the screenshot, do not guess its class from geography or neighbouring countries. Check the live configuration or ask the relevant team.
+> **Important classification rule:** Any destination country not listed in Class A or Class B is Class C. If a country is not visible in the table, do not guess its class from geography or neighbouring countries. Check the live configuration or ask the relevant team.
 
 ---
 
@@ -277,7 +277,7 @@ The supplied table shows **TBC** for Class B and Class C rolling 12-month limits
 
 # 4. System error messages and what they mean
 
-The following messages are shown in the supplied error-message screenshot. Agents should use the exact wording displayed to identify the limit involved.
+The following messages are shown in the App to the customer. Agents should use the exact wording displayed to identify the limit involved.
 
 | Limit identified by the system | Customer-facing system message | Agent interpretation |
 |---|---|---|
@@ -288,7 +288,7 @@ The following messages are shown in the supplied error-message screenshot. Agent
 | Per customer – daily | `Daily limit reached.` | The customer's daily sending allowance has been depleted. |
 | Per customer – calendar month | `Monthly limit reached.` | The customer's calendar-month sending allowance has been depleted. |
 | Per customer – rolling 12 months | `Yearly limit reached.` | The customer's rolling 12-month allowance has been reached. Follow the approved yearly-limit review process. |
-| Somalia/Somaliland monthly cap | General message from the server | The screenshot does not provide a dedicated customer-facing error message for this cap. Investigate the applicable cap and system response; do not assume it is the ordinary monthly-limit error. |
+| Somalia/Somaliland monthly cap | General message from the server | Investigate the applicable cap and system response; do not assume it is the ordinary monthly-limit error. |
 
 > **Agent instruction:** Ask the customer to share the exact error message or a screenshot. Do not classify every message containing the word “limit” as a yearly limit.
 
@@ -395,7 +395,7 @@ Do not tell the customer that their yearly limit has been reached when the actua
 | Rolling 12-month / yearly allowance is depleted | Follow the approved SOF and limit-review process in Section 7. |
 | Error does not match the configured limits or usage does not explain it | Escalate with evidence for investigation. Do not guess or advise the customer to bypass the restriction. |
 
-> **Critical:** If the customer has reached their daily or calendar-month limit, requesting SOF documents is not the first solution. Explain the limit and the applicable reset period. SOF documents should be requested only when the case qualifies for the relevant review process.
+> **Critical:** If the customer has reached their daily or calendar-month limit, requesting SOF documents is not the first solution. Explain the limit and the applicable reset period. SOF documents (Bank statements for the last 3 months) should be requested only when the case qualifies for the relevant review process.
 
 ---
 
@@ -418,7 +418,7 @@ The daily limit is the maximum total amount a customer can send within the appli
 - If the daily allowance has been fully used, explain that the customer must wait for the next applicable daily reset.
 - Do not request SOF documents simply because the daily limit has been reached.
 
-The exact reset time and timezone are not specified in the supplied screenshots. Do not promise a precise reset hour unless confirmed by the system or policy owner.
+The exact reset time should be exactly 24 hours after the time the transaction was made during the day. Do not promise a precise reset hour.
 
 ## 6.2 Calendar-month limit
 
@@ -687,14 +687,14 @@ Include the following information in the escalation:
 
 | Required information | What to provide |
 |---|---|
-| Customer reference | Approved customer identifier (do not include unnecessary personal data) |
+| Customer reference | Approved customer identifier i. user link to the dashboard |
 | Sender country | Country the customer is sending from |
 | Destination country | Country the customer is sending to |
 | Destination class | Class A, B or C |
 | Payout method | Cash or non-cash; include the specific method if relevant |
 | Requested amount | Amount and currency |
 | Exact error | Copy the full system message |
-| Evidence | Screenshot, if available and permitted |
+| Evidence | Screenshot, if available |
 | Relevant limit | Per transaction, daily, monthly, beneficiary monthly or rolling 12 months |
 | Usage calculation | Applicable cap, amount used and remaining allowance |
 | Investigation | Checks already completed and their results |
@@ -775,13 +775,12 @@ Use this checklist before responding to any customer who reports a sending-limit
 
 ## Source and policy notes
 
-This guide has been prepared from the country-classification screenshot, sending-limit table, system error-message table and operational instructions supplied for the document.
+This guide has been prepared by Abdiawal as per my understanding of the SFSA interim sending limits PSI.
 
 - Jira reference: [PRE-936 – Interim Sending Limits](https://talkremit.atlassian.net/browse/PRE-936)
-- The Jira page could not be independently read during preparation. The guide therefore does not claim to reproduce any additional Jira comments, acceptance criteria or decisions.
-- Class B and Class C rolling 12-month limits are shown as **TBC** in the supplied limit table.
+- Class B and Class C rolling 12-month limits are shown as **TBC** in the limit table above.
 - The SEK 100,000 SOF trigger and possible increase to SEK 300,000 were supplied as an operational instruction, but their applicability across destination classes requires confirmation against the approved policy.
-- The exact daily reset time, timezone, exchange-rate source and detailed Somalia/Somaliland monthly-cap calculation were not provided in the screenshots. Agents should verify these through the approved internal systems or relevant policy owners.
+- The exact daily reset time, timezone, exchange-rate source and detailed Somalia/Somaliland monthly-cap calculation were not provided in the PSI But as per the daily limit look at the last transaction time then the daily limit is going to reset after 24 hours prior to the last transaction's time. Agents should verify these through the approved internal systems i.e the Dashboards.
 - If the live configuration or approved policy changes, update this README before continuing to use the old figures.
 
 **End of guide.**
